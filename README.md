@@ -34,8 +34,6 @@ El análisis se guarda solo en tu navegador. Para llevarlo a otro lado, usa *Gua
 
 HTML, CSS y JavaScript sin frameworks, sin dependencias y sin paso de compilación. Usa scripts clásicos (no módulos) para que la página abra con doble clic.
 
-Lo desarrollé con Claude (IA de Anthropic) como asistente de programación: yo definí qué debía hacer y las reglas de cálculo, tomé las decisiones de diseño y revisé los resultados contra los casos de clase.
-
 | Archivo | Qué contiene |
 |---|---|
 | `index.html` | La página. |
